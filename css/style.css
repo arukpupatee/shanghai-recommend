@@ -527,6 +527,63 @@ img {
   border-radius: 999px;
 }
 
+/* ===== Photo Gallery ===== */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.photo-card {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 2px solid transparent;
+  aspect-ratio: 3 / 4;
+  margin: 0;
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+.photo-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--pink-light);
+  box-shadow: var(--shadow-hover);
+}
+
+.photo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.photo-card:hover img {
+  transform: scale(1.06);
+}
+
+.photo-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 2rem 1rem 0.9rem;
+  background: linear-gradient(transparent, rgba(74, 63, 85, 0.82));
+  color: var(--white);
+}
+
+.photo-caption h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.15rem;
+}
+
+.photo-caption p {
+  font-size: 0.82rem;
+  line-height: 1.4;
+  opacity: 0.92;
+}
+
 /* ===== Modal ===== */
 .modal {
   border: none;
@@ -561,7 +618,7 @@ img {
 }
 
 .modal-content h3,
-.modal-content p {
+.modal-content > p {
   padding: 0 1.75rem;
 }
 
@@ -595,6 +652,36 @@ img {
 
 #modal-body {
   color: var(--text-light);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  padding: 0 1.75rem;
+}
+
+#modal-body p {
+  margin-bottom: 0.85rem;
+}
+
+.modal-detail {
+  list-style: none;
+  padding: 0 1.75rem;
+  margin: 0;
+}
+
+.modal-detail li {
+  padding: 0.45rem 0;
+  border-top: 1px solid var(--pink-light);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.modal-detail li:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.modal-detail strong {
+  color: var(--text);
+  font-weight: 600;
 }
 
 /* ===== Food Grid ===== */
@@ -639,15 +726,15 @@ img {
   padding: 1rem 1.25rem 1.25rem;
 }
 
-.food-card-body strong {
-  display: block;
-  margin-bottom: 0.25rem;
+.food-card-body h3 {
   font-size: 1.05rem;
+  margin-bottom: 0.35rem;
 }
 
 .food-card-body p {
   color: var(--text-light);
   font-size: 0.9rem;
+  margin-bottom: 0.75rem;
 }
 
 /* ===== Costs ===== */
@@ -725,6 +812,48 @@ img {
 .cost-total-note {
   font-size: 0.8rem;
   color: var(--text-light);
+}
+
+/* ===== Join CTA ===== */
+.join-box {
+  max-width: 560px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, var(--pink-light), var(--mint));
+  border-radius: var(--radius);
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: var(--shadow-hover);
+  border: 2px solid var(--white);
+}
+
+.join-box h2 {
+  margin-bottom: 0.75rem;
+}
+
+.join-lead {
+  color: var(--text-light);
+  margin-bottom: 1.25rem;
+}
+
+.join-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.join-note {
+  font-size: 0.95rem;
+  color: var(--text);
+  margin-bottom: 1.5rem;
+}
+
+.join-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 /* ===== Footer ===== */
@@ -822,5 +951,10 @@ img {
   .place-grid,
   .food-grid {
     grid-template-columns: 1fr;
+  }
+
+  .photo-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
   }
 }

@@ -1,6 +1,6 @@
 # Shanghai Trip Invite Website
 
-Static interactive website to invite friends to travel to Shanghai. Content is placeholder for now — fill in Thai copy later.
+Static interactive website to invite friends to travel to Shanghai (Sep 3–8, 2026). Thai copy filled in; swap Unsplash images to `assets/` when ready.
 
 ## Goals
 
@@ -20,23 +20,26 @@ Static interactive website to invite friends to travel to Shanghai. Content is p
 └── PROJECT.md          # This file
 ```
 
-## Page Sections (placeholders)
+## Page Sections
 
 | Section ID   | Thai title              | Purpose                          |
 |-------------|-------------------------|----------------------------------|
 | `#hero`     | ไปเที่ยวเซี่ยงไฮ้กันนะ! | Hook + short invite              |
-| `#why`      | ทำไมต้องเซี่ยงไฮ้?      | Reasons to visit                 |
-| `#places`   | ที่เที่ยวห้ามพลาด       | Attractions (cards)              |
-| `#food`     | อาหารต้องลอง            | Food highlights                  |
+| `#why`      | ทำไมต้องเซี่ยงไฮ้?      | Reasons to visit (6 cards)       |
+| `#places`   | ที่เที่ยวห้ามพลาด       | 10 attractions + modals          |
+| `#food`     | อาหารต้องลอง            | 6 food cards                     |
 | `#costs`    | ค่าใช้จ่าย              | Budget breakdown per category    |
+| `#join`     | พร้อมไปด้วยกันไหม?     | Trip recap + invite CTA          |
 
-## Content TODO (fill later)
+## Content status
 
-- [ ] Hero subtitle and dates
-- [ ] 3–5 bullet reasons in `#why`
-- [ ] 4–6 place cards with real names, photos, blurbs
-- [ ] 4–6 food items
-- [ ] Cost estimates (flight, hotel, food, activities, total per person)
+- [x] Hero subtitle and dates (3–8 Sep 2026)
+- [x] 6 reason cards in `#why`
+- [x] 10 place cards with modals (times, transport, tips)
+- [x] 6 food items
+- [x] Cost estimates (~฿23,500/person, shared room)
+- [ ] Replace Unsplash images with trip photos in `assets/`
+- [ ] Add contact link (Line / chat) in `#join` when ready
 
 ## Design Tokens
 
